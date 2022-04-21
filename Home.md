@@ -16,4 +16,6 @@
 # 第4ターム
 
 # 参考資料
-
+- [Photon Unity Networking チュートリアル](https://doc.photonengine.com/ja-jp/pun/current/demos-and-tutorials/pun-basics-tutorial/intro)
+- [PUN2（Photon Unity Networking 2）で始めるオンラインゲーム開発入門](https://zenn.dev/o8que/books/bdcb9af27bdd7d)
+- [昨年度の内容](https://github.com/dsuz/network-game-dev-2021/wiki/)
